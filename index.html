@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrisisConnect 3D - User</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color:#ffe5e5;">
+
+    <!-- Top Banner -->
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+        <!-- Left Corner Image -->
+        <img src="assets/helping_hands.png" 
+             alt="Helping Hands" 
+             style="max-width:120px; height:auto; border-radius:8px;">
+
+        <!-- Center Emergency Image -->
+        <img src="assets/emergency.png" 
+             alt="Emergency" 
+             style="max-width:300px; height:auto;">
+
+        <!-- Empty placeholder for alignment -->
+        <div style="width:120px;"></div>
+    </div>
+
+    <div class="container">
+        <h1 style="color:#d10000;">🚨 CrisisConnect 3D</h1>
+        <p>Send Emergency SOS</p>
+        <input type="text" id="name" placeholder="Your Name">
+        <textarea id="emergency" placeholder="Describe your emergency"></textarea>
+        <button onclick="sendSOS()">Send SOS</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
